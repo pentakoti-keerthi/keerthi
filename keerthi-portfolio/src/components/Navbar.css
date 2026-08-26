@@ -1,0 +1,252 @@
+/* ================================
+   NAVBAR
+================================ */
+
+.navbar {
+  position: fixed;
+  top: 18px;
+  left: 4%;
+  width: 92%;
+  height: 72px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 32px;
+
+  background:papayawhip;
+
+  border: 1px solid #e7e8f0;
+  border-radius: 20px;
+
+  box-shadow:
+    0 10px 35px rgba(40, 45, 70, 0.07);
+
+  backdrop-filter: blur(15px);
+
+  z-index: 1000;
+}
+
+
+/* ================================
+   LOGO
+================================ */
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+
+  font-family: "Playfair Display", serif;
+
+  font-size: 2rem;
+  font-weight: 700;
+
+  letter-spacing: -1px;
+
+  color:purple;
+
+  cursor: pointer;
+}
+
+.logo-main {
+  position: relative;
+}
+
+.logo-dot {
+  color: palevioletred;
+
+  font-size: 2.5rem;
+
+  margin-left: 2px;
+
+  line-height: 0;
+}
+
+
+/* ================================
+   NAVIGATION
+================================ */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+
+  gap: 38px;
+
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ================================
+   NAV LINK
+================================ */
+
+.navbar-links a {
+  display: flex;
+  align-items: center;
+
+  gap: 7px;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 0.9rem;
+  font-weight: 500;
+
+  color: rebeccapurple;
+
+  text-decoration: none;
+
+  transition: all 0.3s ease;
+}
+
+
+/* ================================
+   NAV ICON
+================================ */
+
+.nav-icon {
+  font-size: 1rem;
+
+  color: purple;
+
+  transition: all 0.3s ease;
+}
+
+.navbar-links a:hover {
+  color: #7064d8;
+
+  transform: translateY(-2px);
+}
+
+.navbar-links a:hover .nav-icon {
+  color: #7064d8;
+
+  transform: scale(1.2);
+}
+
+
+/* ================================
+   CONTACT BUTTON
+================================ */
+
+.contact-btn {
+  padding: 11px 19px;
+
+  border: 1px solid #dedcf7;
+
+  border-radius: 12px;
+
+  background: #f5f3ff;
+
+  color: #6257c8 !important;
+
+  font-weight: 600 !important;
+
+  transition: all 0.3s ease;
+}
+
+.contact-btn span {
+  font-size: 1.1rem;
+
+  transition: transform 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #7165d9;
+
+  border-color: #7165d9;
+
+  color: white !important;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 20px rgba(113, 101, 217, 0.2);
+}
+
+.contact-btn:hover span {
+  transform: translate(3px, -3px);
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 1000px) {
+
+  .navbar {
+    padding: 0 22px;
+  }
+
+  .navbar-links {
+    gap: 22px;
+  }
+
+  .navbar-links a {
+    font-size: 0.82rem;
+  }
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 750px) {
+
+  .navbar {
+    height: auto;
+
+    padding: 16px 20px;
+
+    flex-direction: column;
+
+    gap: 15px;
+  }
+
+  .navbar-logo {
+    font-size: 1.7rem;
+  }
+
+  .navbar-links {
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 12px 20px;
+  }
+
+  .navbar-links a {
+    font-size: 0.8rem;
+  }
+
+}
+
+
+/* ================================
+   SMALL MOBILE
+================================ */
+
+@media (max-width: 480px) {
+
+  .navbar {
+    top: 8px;
+    left: 3%;
+    width: 94%;
+  }
+
+  .navbar-links {
+    gap: 10px 15px;
+  }
+
+  .nav-icon {
+    display: none;
+  }
+
+}

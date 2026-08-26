@@ -1,0 +1,134 @@
+.internship-section {
+  padding: 90px 8%;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+.internship-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #64748b;
+  font-size: 17px;
+  margin-bottom: 50px;
+}
+
+.internship-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.internship-card {
+  display: flex;
+  gap: 22px;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.internship-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+.internship-icon {
+  min-width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e0f2fe;
+  border-radius: 50%;
+  font-size: 26px;
+}
+
+.internship-content {
+  flex: 1;
+}
+
+.internship-content h3 {
+  font-size: 21px;
+  margin: 0 0 8px;
+  color: #0f172a;
+}
+
+.internship-content h4 {
+  font-size: 17px;
+  margin: 0 0 8px;
+  color: #2563eb;
+}
+
+.internship-duration {
+  display: inline-block;
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.internship-content p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 18px;
+}
+
+.internship-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.internship-skills span {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .internship-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .internship-section {
+    padding: 70px 5%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .section-title {
+    font-size: 32px;
+  }
+
+  .internship-card {
+    flex-direction: column;
+    padding: 25px;
+  }
+
+  .internship-icon {
+    width: 55px;
+  }
+
+  .internship-content h3 {
+    font-size: 19px;
+  }
+}
